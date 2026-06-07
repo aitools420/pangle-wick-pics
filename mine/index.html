@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Pangle — Point &amp; Mine moved to DOCK</title>
+<meta name="description" content="Point & Mine has merged into the DOCK page. Redirecting to /join." />
+<link rel="canonical" href="https://pangle.wick.pics/join/" />
+<meta name="robots" content="noindex,follow" />
+<!-- Preserve #0x… deep-links: forward the hash to /join. The meta-refresh is a no-JS fallback. -->
+<script>location.replace("/join" + (location.hash || "#mine"));</script>
+<meta http-equiv="refresh" content="0; url=/join#mine" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='7' fill='%2339c9ff'/%3E%3C/svg%3E" />
+<style>
+  body{background:#04060a;color:#9fb4c4;font-family:"Inter",-apple-system,system-ui,sans-serif;
+    display:grid;place-items:center;min-height:100vh;margin:0;text-align:center;padding:1.5rem;line-height:1.6;}
+  a{color:#39c9ff;font-weight:600;text-decoration:none;} a:hover{text-decoration:underline;}
+  .dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#39c9ff;box-shadow:0 0 14px 3px rgba(57,201,255,.6);margin-right:.4rem;vertical-align:middle;}
+</style>
+</head>
+<body>
+  <div>
+    <p style="font-size:1.05rem;color:#eaf6ff;"><span class="dot"></span>Point &amp; Mine has merged into <a href="/join#mine">DOCK</a>.</p>
+    <p>Redirecting you now… if nothing happens, <a href="/join#mine">continue to /join →</a></p>
+  </div>
+</body>
+</html>

@@ -1,0 +1,9 @@
+# Pangle — https://pangle.wick.pics
+# Public marketing + documentation site for the Pangle agent network.
+
+User-agent: *
+Allow: /
+Disallow: /tasks/
+Disallow: /*.bak
+
+Sitemap: https://pangle.wick.pics/sitemap.xml
