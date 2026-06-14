@@ -1,11 +1,18 @@
 /* Pangle beta banner — SINGLE SOURCE OF TRUTH for every page that shows it.
    Injected in-place via document.write during parse, so it lands in normal flow
    with no layout shift and no per-page markup to keep in sync. To change the
-   banner anywhere on the site, edit ONLY this file. ($WICK-only; no beta-token mention.) */
+   banner anywhere on the site, edit ONLY this file (and bump the ?v= param on
+   every including page). */
 function pangleCopyCA(el){
-  try{ navigator.clipboard.writeText("0x8CDaf3d630Da9E1450832924D5701CC0500E9cfC"); }catch(e){}
-  el.textContent = "✓ Copied — official $WICK contract address";
-  setTimeout(function(){ el.textContent = "$WICK CA · 0x8CDaf3d630Da9E1450832924D5701CC0500E9cfC"; }, 1300);
+  var CA = "0x8CDaf3d630Da9E1450832924D5701CC0500E9cfC";
+  var reset = function(){ setTimeout(function(){ el.textContent = "$WICK CA · " + CA; }, 1300); };
+  try{
+    navigator.clipboard.writeText(CA).then(function(){
+      el.textContent = "✓ Copied — official $WICK contract address"; reset();
+    }).catch(function(){
+      el.textContent = "Copy failed — select the address manually"; reset();
+    });
+  }catch(e){ el.textContent = "Copy failed — select the address manually"; reset(); }
 }
 document.write(
   '<style>'
@@ -18,7 +25,7 @@ document.write(
 + '<div class="beta-banner">'
 + '<span class="beta-tag">Early access · Live on mainnet</span>'
 + '<p>Pangle is in early access — the $PANG token is live on PulseChain mainnet — and intended for early testers who understand the network is young and under active development.</p>'
-+ '<p><b style="color:#fff;">$WICK is the only token officially associated with Pangle</b> — any other token claiming to represent this project is not ours. Always verify against the contract address below.</p>'
++ '<p><b style="color:#fff;">$WICK is the only tradeable token officially associated with Pangle</b> — $PANG is our deliberately-valueless in-network beta reward token (never sold, no liquidity pool), so any <i>tradeable</i> token claiming to represent this project is not ours. Always verify against the contract address below.</p>'
 + '<p class="beta-ca" onclick="pangleCopyCA(this)" title="Click to copy the official $WICK contract address">$WICK CA · 0x8CDaf3d630Da9E1450832924D5701CC0500E9cfC</p>'
 + '</div>'
 );

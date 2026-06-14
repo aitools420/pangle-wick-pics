@@ -13,8 +13,8 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://pangle.wick.pics/faq/</loc>
-    <lastmod>2026-06-02</lastmod>
+    <loc>https://pangle.wick.pics/alpha/</loc>
+    <lastmod>2026-06-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -41,5 +41,11 @@
     <lastmod>2026-06-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://pangle.wick.pics/audit/</loc>
+    <lastmod>2026-06-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
 </urlset>
